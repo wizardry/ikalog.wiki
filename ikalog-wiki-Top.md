@@ -1,4 +1,4 @@
-Welcome to the ikalog wiki!
+documents
 
 ### [[構成]]
 
