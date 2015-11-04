@@ -1,1 +1,7 @@
-Welcome to the ikalog wiki!
+# ikalog wiki Top
+
+documents
+
+### [[構成]]
+
+### [[仕様memo]]
