@@ -1,5 +1,5 @@
 Welcome to the ikalog wiki!
 
-[[構成]]
+### [[構成]]
 
-[[仕様memo]]
+### [[仕様memo]]
